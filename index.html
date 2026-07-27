@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body bgcolor="black">
+    <div class="container">
+        <header>
+            <h1>Student Hub</h1>
+        </header>
+
+        <div class="main-layout">
+            <section class="form-section">
+                <h2 id="formTitle">Add New Student</h2>
+                <form id="studentForm" >
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" id="fullName" placeholder="Shubham Gupta">
+                        <small class="error-msg"></small>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="email" placeholder="abc@example.com">
+                        <small class="error-msg"></small>
+                    </div>
+                    <div class="form-group">
+                        <label>Age</label>
+                        <input type="number" id="age" placeholder="22">
+                        <small class="error-msg"></small>
+                    </div>
+                    <div class="form-group">
+                        <label>Course</label>
+                        <input type="text" id="course" placeholder="Web Development">
+                        <small class="error-msg"></small>
+                    </div>
+                    <div class="form-group">
+                        <label>fee</label>
+                        <input type="number" id="fee">
+                        <small class="error-msg"></small>
+                    </div>
+                    
+                    <button type="submit" id="submitBtn" class="btn btn-action">Add Student</button>
+                    <button type="button" id="cancelBtn" class="btn btn-danger hidden">Cancel</button>
+                </form>
+            </section>
+
+            <section class="list-section">
+                <div class="controls">
+                    <input type="text" id="searchBar" placeholder="Search name or course...">
+                    <div class="counter-box">Total: <span id="studentCount">0</span></div>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Age</th>
+                                <th>Course</th>
+                                <th>Actions</th>
+                                <th>fee</th>
+                            </tr>
+                        </thead>
+                        <tbody id="studentTableBody"></tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
